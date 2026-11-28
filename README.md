@@ -52,5 +52,10 @@ Patch **wajib** diterapkan pada file **`.iso` standar** (bukan `.rvz` atau `.wbf
 - Beberapa ilustrasi panduan strategi (*tutorial*) dan kaligrafi judul *stage* masih menggunakan aset asli Jepang.
 - Seluruh alur permainan dan *save data* berjalan stabil tanpa *crash*. Perbaikan tata letak UI akan hadir di pembaruan **v1.0**.
 
+##### Tips Penting untuk Pengguna B2HWii-Android (Agar Save Lama Terbaca & Tidak Stuck):
+​1. Jika muncul pop-up "Ini bukan disc asli", cukup tekan TETAP MAIN (notifikasi ini muncul karena ukuran arsip terkompresi mod lebih ringkas dari disc ori, tetapi struktur data tetap 100% utuh).
+  
+​2. Jika gagal memuat save data lama (basara2w.dat) atau tertimpa save kosong: Lakukan Hapus Data & Cache (Clear Data & Cache) pada aplikasi B2HWii-Android lewat Pengaturan HP terlebih dahulu, lalu buka ulang aplikasinya, pilih file .rvz/.iso Bahasa Indonesia, tekan TETAP MAIN, dan baru impor kembali file save lama Anda.
+
 ## Kredit
 - **Lokalisasi & Rekayasa Biner:** HaoRan-ID

@@ -2,6 +2,9 @@
 
 Proyek lokalisasi **100% Bahasa Indonesia** untuk game **Sengoku Basara 2 Heroes (Nintendo Wii — Game ID: `RBSJ08`)**. Dapat dimainkan di **Dolphin Emulator (PC/Android)**, konsol Wii, maupun aplikasi portingan Android seperti **B2HWii-Android (`PotatoRecomp`)**.
 
+> **PENTING — Pahami Jenis File di Halaman Ini:**
+> Repositori GitHub ini **hanya menyediakan file patch (`.xdelta`, ~400 MB)** dan **tidak menyertakan file game (`.iso`/`.rvz`)**.
+
 ## Fitur Utama
 - **100% Dialog Cerita & Pertempuran:** Seluruh rute *Story Mode*, *Conquest (Tenka Touitsu)*, *Free Battle*, *Grand Tournament*, dan *2P Mode* (5.297 arsip dialog).
 - **100% Menu Teks & Ensiklopedia:** Seluruh deskripsi 240 senjata, zirah, item, jurus khusus, info musuh, hingga biografi 30 karakter di *Gallery*.

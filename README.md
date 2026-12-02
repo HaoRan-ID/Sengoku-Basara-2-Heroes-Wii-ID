@@ -1,19 +1,18 @@
-# Sengoku Basara 2 Heroes (Wii) — Mod Translasi Bahasa Indonesia [v0.9 Public Beta]
-
-Proyek lokalisasi **100% Bahasa Indonesia** untuk game **Sengoku Basara 2 Heroes (Nintendo Wii — Game ID: `RBSJ08`)**. Dapat dimainkan di **Dolphin Emulator (PC/Android)**, konsol Wii, maupun aplikasi portingan Android seperti **B2HWii-Android (`PotatoRecomp`)**.
+# Sengoku Basara 2 Heroes (Wii) — Mod Translasi Bahasa Indonesia (Complete 100% Latin Edition) [v1.0]
 
 > **PENTING — Pahami Jenis File di Halaman Ini:**
-> Repositori GitHub ini **hanya menyediakan file patch (`.xdelta`, ~400 MB)** dan **tidak menyertakan file game (`.iso`/`.rvz`)**.
+> Repositori GitHub ini **hanya menyediakan file patch (`.xdelta`)** dan **tidak menyertakan file game (`.iso` / `.rvz`)**.
+> - **Sudah punya file `Basara_Heroes_2.iso` (Jepang asli)?** Unduh file `Basara_Heroes_2_INDO_Complete100_v1.0.xdelta` di menu **[Releases](../../releases)** sebelah kanan, lalu tambal menggunakan **Delta Patcher** (PC) atau **UniPatcher** (Android).
 
-## Fitur Utama
-- **100% Dialog Cerita & Pertempuran:** Seluruh rute *Story Mode*, *Conquest (Tenka Touitsu)*, *Free Battle*, *Grand Tournament*, dan *2P Mode* (5.297 arsip dialog).
+---
+
+## Cakupan Lokalisasi (Complete 100% Latin Edition)
+- **100% Dialog Cerita & Pertempuran:** Seluruh rute *Story Mode*, *Conquest (Tenka Touitsu)*, *Free Battle*, *Grand Tournament*, dan *2P Mode* (5.297 arsip dialog) diterjemahkan ke Bahasa Indonesia.
 - **100% Menu Teks & Ensiklopedia:** Seluruh deskripsi 240 senjata, zirah, item, jurus khusus, info musuh, hingga biografi 30 karakter di *Gallery*.
-- **Lokalisasi Grafis UI (Varian Full UI):** Tombol layar judul, pilihan mode, layar persiapan, hingga banner notifikasi misi dalam Bahasa Indonesia.
+- **Konversi Grafis UI & Nama ke Alfabet Latin:** Tombol menu, layar persiapan, banner notifikasi misi, nama karakter playable, jenderal musuh, nama pasukan, hingga judul stage telah dikonversi ke alfabet Latin / Bahasa Indonesia.
 - **Game ID Tetap `RBSJ08`:** Save data lama dan profil kontrol layar sentuh bawaan otomatis terbaca.
 
-## Varian Patch yang Tersedia (Unduh di Menu *Releases*)
-1. **`Basara_Heroes_2_INDO_FullUI_v0.9.xdelta`** — Terjemahan teks 100% + tombol & banner grafis menu Bahasa Indonesia.
-2. **`Basara_Heroes_2_INDO_CleanText_v0.9.xdelta`** — Terjemahan teks 100% dengan tampilan tombol/logo grafis Jepang original.
+---
 
 ## Syarat File Sumber (Source ISO)
 Patch **wajib** diterapkan pada file **`.iso` standar** (bukan `.rvz` atau `.wbfs`):
@@ -28,37 +27,38 @@ Patch **wajib** diterapkan pada file **`.iso` standar** (bukan `.rvz` atau `.wbf
 
 ## Cara Pemasangan (Patching)
 
-### A. Untuk Pengguna PC (Windows / Linux)
-1. Unduh file `.xdelta` pilihan Anda dari halaman **[Releases](../../releases)**.
+### A. Pengguna PC (Windows / Linux — Dolphin Emulator)
+1. Unduh file **`Basara_Heroes_2_INDO_Complete100_v1.0.xdelta`** dari halaman **[Releases](../../releases)**.
 2. Unduh aplikasi **Delta Patcher** (`DeltaPatcher.exe`).
 3. Buka Delta Patcher:
    - **Original file:** Pilih file `Basara_Heroes_2.iso` (Jepang asli).
    - **XDelta patch:** Pilih file `.xdelta` yang baru diunduh.
-4. Klik **Apply patch** dan tunggu hingga proses selesai.
-5. *(Opsional)* Untuk menghemat penyimpanan (dari 4,37 GB menjadi ~3,4 GB), konversi kembali ISO hasil patch ke `.rvz` lewat Dolphin (*Klik kanan → Convert File → RVZ*).
+4. Klik **Apply patch** dan tunggu sekitar 50 detik hingga selesai.
+5. *(Opsional)* Konversi kembali ISO hasil patch ke `.rvz` lewat Dolphin (*Klik kanan → Convert File → RVZ*) untuk menghemat ruang penyimpanan.
 
-### B. Untuk Pengguna Android (Dolphin / B2HWii-Android)
+### B. Pengguna Android (Dolphin / B2HWii-Android `PotatoRecomp`)
 1. Pastikan file game Anda sudah berformat `.iso` (bukan `.rvz`).
 2. Unduh aplikasi **UniPatcher** (Android) dan file `.xdelta` dari halaman **[Releases](../../releases)**.
 3. Buka **UniPatcher**:
    - **Patch file:** Pilih file `.xdelta`.
    - **ROM file:** Pilih file `Basara_Heroes_2.iso`.
-   - **Output file:** Tentukan nama output (misalnya `Basara_Heroes_2_INDO.iso`), lalu tekan tombol simpan/apply.
-4. **Menjalankan di B2HWii-Android (`PotatoRecomp`) / Dolphin:**
-   - Buka **B2HWii-Android** atau **Dolphin Emulator**, arahkan direktori game ke file ISO hasil patch tersebut.
-   - Karena ID disc tetap `RBSJ08`, tombol virtual bawaan B2HWii-Android dan save data lama akan langsung aktif otomatis.
+   - **Output file:** Tentukan nama file output (misalnya `Basara_Heroes_2_INDO_COMPLETE_100.iso`), lalu tekan tombol simpan/apply.
+4. Buka **B2HWii-Android** atau **Dolphin Emulator**, lalu muat file ISO hasil patch tersebut.
 
 ---
 
-## Catatan Versi Beta (Known Issues v0.9)
-- Pada varian **Full UI**, beberapa label tombol menu utama dan sub-menu masih sedikit terpotong di sisi kanan serta memerlukan penyesuaian jarak huruf (*kerning*).
-- Beberapa ilustrasi panduan strategi (*tutorial*) dan kaligrafi judul *stage* masih menggunakan aset asli Jepang.
-- Seluruh alur permainan dan *save data* berjalan stabil tanpa *crash*. Perbaikan tata letak UI akan hadir di pembaruan **v1.0**.
+## Tips Khusus Pengguna B2HWii-Android (`PotatoRecomp`)
+1. **Pop-up *"Ini bukan disc asli"*:** Saat pertama kali memilih file game hasil modifikasi, aplikasi akan menampilkan peringatan bahwa ukuran `linkData.afs` berbeda dari disc ori. Langsung tekan tombol **TETAP MAIN**—game akan berjalan normal.
+2. **Memuat Save Data Lama (`basara2w.dat`):** Karena Game ID tetap **`RBSJ08`**, save data lama tetap kompatibel. Jika save data lama gagal dimuat atau tertimpa save baru yang kosong:
+   - Buka **Pengaturan HP → Aplikasi → B2HWii-Android → Penyimpanan → Hapus Data & Cache (*Clear Data & Cache*)**.
+   - Buka ulang aplikasi, pilih file `.rvz`/`.iso` Bahasa Indonesia, tekan **TETAP MAIN**, lalu impor ulang file save lama Anda.
 
-##### Tips Penting untuk Pengguna B2HWii-Android (Agar Save Lama Terbaca & Tidak Stuck):
-​1. Jika muncul pop-up "Ini bukan disc asli", cukup tekan TETAP MAIN (notifikasi ini muncul karena ukuran arsip terkompresi mod lebih ringkas dari disc ori, tetapi struktur data tetap 100% utuh).
-  
-​2. Jika gagal memuat save data lama (basara2w.dat) atau tertimpa save kosong: Lakukan Hapus Data & Cache (Clear Data & Cache) pada aplikasi B2HWii-Android lewat Pengaturan HP terlebih dahulu, lalu buka ulang aplikasinya, pilih file .rvz/.iso Bahasa Indonesia, tekan TETAP MAIN, dan baru impor kembali file save lama Anda.
+---
+
+## Catatan Rilis (Known Issues v1.0)
+- Game 100% *playable* dan stabil di Dolphin Emulator maupun B2HWii-Android.
+- Masih terdapat beberapa detail minor pada pemotongan teks panjang dan tampilan elemen UI tertentu yang akan dirapikan bertahap pada pembaruan berikutnya.
+- Jika menemukan *typo* atau bug tampilan baru, silakan laporkan melalui tab **[Issues](../../issues)** atau kolom komentar komunitas beserta tangkapan layarnya.
 
 ## Kredit
 - **Lokalisasi & Rekayasa Biner:** HaoRan-ID
